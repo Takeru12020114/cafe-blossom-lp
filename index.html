@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <!-- 表示領域（ビューポート）の設定：スマートフォンでの表示を最適化します -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafe Blossom（カフェ ブロッサム） | 地元商店街のスイーツ・コーヒー専門店</title>
+  <meta name="description" content="地元商店街にひっそりと佇む、20〜30代女性に人気のおしゃれなカフェ「Cafe Blossom（カフェ ブロッサム）」。こだわりのブロッサムブレンドや季節のスイーツで、心ほどける温かいひとときをお届けします。">
+
+  <!-- Google Fontsの読み込み：「M PLUS Rounded 1c」（丸ゴシック体）と「Klee One」（手書き風の綺麗な明朝体） -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <!-- 外部CSSファイルの読み込み -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       ヘッダーセクション（ロゴとナビゲーション）
+       ========================================== -->
+  <header class="header">
+    <div class="header-container">
+      <!-- ロゴエリア -->
+      <a href="#" class="logo">
+        <!-- 桜の花をあしらったSVGロゴ -->
+        <svg class="logo-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 2C11.5 5 9 6.5 7.5 7.5C6 8.5 4 8 3 9.5C2 11 3 13 4.5 13.5C6 14 7.5 13 9 14.5C10.5 16 10 18 11.5 19C13 20 15 19 15.5 17.5C16 16 15 14.5 16.5 13C18 11.5 20 12 21 10.5C22 9 21 7 19.5 6.5C18 6 16.5 7 15 5.5C13.5 4 14 2 12 2Z" fill="#E4A5A5"/>
+          <circle cx="12" cy="11" r="2.5" fill="#FFF8E7"/>
+        </svg>
+        <span class="logo-text">Cafe Blossom</span>
+      </a>
+
+      <!-- ナビゲーションメニュー（PC用） -->
+      <nav class="nav-menu" id="navMenu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#concept" class="nav-link">Concept</a></li>
+          <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+          <li class="nav-item"><a href="#shop" class="nav-link">Shop</a></li>
+          <li class="nav-item"><a href="#access" class="nav-link">Access</a></li>
+        </ul>
+      </nav>
+
+      <!-- ハンバーガーメニューボタン（スマートフォン用） -->
+      <button class="menu-toggle" id="menuToggle" aria-label="メニューを開閉する" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       ヒーローセクション（メインビジュアル）
+       ========================================== -->
+  <section class="hero">
+    <!-- 背景にぼかしやグラデーションを重ねるためのオーバーレイ -->
+    <div class="hero-overlay"></div>
+    <div class="hero-content fade-in-up">
+      <span class="hero-subtitle">お花に囲まれた、小さな隠れ家カフェ</span>
+      <h1 class="hero-title">花咲くカフェタイムを、<br>あなたに。</h1>
+      <p class="hero-description">心ほどける、特別な一杯と手作りスイーツ</p>
+      <a href="#menu" class="btn btn-primary">メニューを見る</a>
+    </div>
+    <!-- 下部を波形に切り取る装飾用のSVG（柔らかい印象を与えるため） -->
+    <div class="hero-wave">
+      <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+        <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V0C26.9,8.75,57.05,18.3,90.58,27,172.5,48.25,248.8,69.93,321.39,56.44Z" fill="#FFF8E7"></path>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       コンセプト紹介セクション
+       ========================================== -->
+  <section id="concept" class="concept section-padding">
+    <div class="container">
+      <div class="section-header fade-in-trigger">
+        <span class="section-subtitle">Our Concept</span>
+        <h2 class="section-title">お店のこだわり</h2>
+      </div>
+      
+      <div class="concept-content fade-in-trigger">
+        <div class="concept-image-wrapper">
+          <!-- カフェのナチュラルな雰囲気が伝わるテーブル上の画像 -->
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80" alt="Cafe Blossomの店内の雰囲気" class="concept-image" loading="lazy">
+        </div>
+        <div class="concept-text-box">
+          <p class="concept-lead">地元の商店街にひっそりと佇む、<br>花とコーヒーの小さなお店です。</p>
+          <p class="concept-text">
+            Cafe Blossomは、忙しい日常から少しだけ離れて、自分だけの心地よい時間を過ごせる場所。木漏れ日が差し込む温かい空間で、淹れたてのコーヒーと、一つひとつ丁寧につくる季節のスイーツをご用意しています。
+          </p>
+          <p class="concept-text">
+            扉を開けた瞬間に広がる香ばしいコーヒーの香りと、優しいお花の彩りに包まれて、心がほどける特別なひとときをお過ごしください。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       おすすめメニューセクション
+       ========================================== -->
+  <section id="menu" class="menu section-padding">
+    <!-- 背景に丸い装飾用の模様を配置 -->
+    <div class="bg-circle bg-circle-1"></div>
+    <div class="bg-circle bg-circle-2"></div>
+
+    <div class="container">
+      <div class="section-header fade-in-trigger">
+        <span class="section-subtitle">Recommended Menu</span>
+        <h2 class="section-title">おすすめメニュー</h2>
+      </div>
+
+      <!-- メニューのグリッド型リスト -->
+      <div class="menu-grid">
+        
+        <!-- メニュー 1: ストロベリーラテ -->
+        <div class="menu-card fade-in-trigger">
+          <div class="menu-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fc9f?auto=format&fit=crop&w=600&h=600&q=80" alt="ストロベリーラテ" class="menu-img" loading="lazy">
+            <span class="menu-badge">人気 No.1</span>
+          </div>
+          <div class="menu-info">
+            <h3 class="menu-name">ストロベリーラテ</h3>
+            <p class="menu-description">自家製のいちごコンフィチュールに濃厚なミルクとエスプレッソを合わせました。ほんのりピンク色の可愛いラテです。</p>
+            <div class="menu-footer">
+              <span class="menu-price">¥650 <span class="tax-in">(税込)</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- メニュー 2: 季節のタルト -->
+        <div class="menu-card fade-in-trigger">
+          <div class="menu-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=600&h=600&q=80" alt="季節のタルト" class="menu-img" loading="lazy">
+            <span class="menu-badge">限定</span>
+          </div>
+          <div class="menu-info">
+            <h3 class="menu-name">季節のタルト</h3>
+            <p class="menu-description">サクサクに焼き上げた自家製タルト生地に、カスタードと旬のフレッシュなフルーツを贅沢にたっぷりと飾りました。</p>
+            <div class="menu-footer">
+              <span class="menu-price">¥580 <span class="tax-in">(税込)</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- メニュー 3: ブロッサムブレンド -->
+        <div class="menu-card fade-in-trigger">
+          <div class="menu-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&h=600&q=80" alt="ブロッサムブレンド" class="menu-img" loading="lazy">
+            <span class="menu-badge">おすすめ</span>
+          </div>
+          <div class="menu-info">
+            <h3 class="menu-name">ブロッサムブレンド</h3>
+            <p class="menu-description">エチオピア産の豆をベースに、華やかな香りと柔らかなコク、すっきりとした甘みのある余韻が特徴のハウスブレンドです。</p>
+            <div class="menu-footer">
+              <span class="menu-price">¥500 <span class="tax-in">(税込)</span></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- メニュー 4: 抹茶カヌレ -->
+        <div class="menu-card fade-in-trigger">
+          <div class="menu-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=600&h=600&q=80" alt="抹茶カヌレ" class="menu-img" loading="lazy">
+          </div>
+          <div class="menu-info">
+            <h3 class="menu-name">抹茶カヌレ</h3>
+            <p class="menu-description">宇治抹茶を贅沢に使用し、外側は香ばしくカリッと、内側はとろけるようにしっとりと焼き上げた大人な甘さのカヌレです。</p>
+            <div class="menu-footer">
+              <span class="menu-price">¥420 <span class="tax-in">(税込)</span></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       店舗情報 & アクセスセクション
+       ========================================== -->
+  <section id="shop" class="shop section-padding">
+    <div class="container">
+      <div class="section-header fade-in-trigger">
+        <span class="section-subtitle">Information & Access</span>
+        <h2 class="section-title">店舗情報・アクセス</h2>
+      </div>
+
+      <div class="shop-grid">
+        <!-- 店舗情報テキストエリア -->
+        <div class="shop-info-box fade-in-trigger">
+          <div class="shop-logo">
+            <span class="shop-logo-text">Cafe Blossom</span>
+          </div>
+          <table class="info-table">
+            <tr>
+              <th>住所</th>
+              <td>〒152-0035<br>東京都目黒区自由が丘 1-2-3<br>Blossomビル 1F (商店街内)</td>
+            </tr>
+            <tr>
+              <th>営業時間</th>
+              <td>10:00 - 19:00</td>
+            </tr>
+            <tr>
+              <th>定休日</th>
+              <td>毎週水曜日</td>
+            </tr>
+            <tr>
+              <th>電話番号</th>
+              <td>03-1234-5678</td>
+            </tr>
+            <tr>
+              <th>席数</th>
+              <td>15席 (全席禁煙・フリーWi-Fi完備)</td>
+            </tr>
+          </table>
+        </div>
+
+        <!-- Googleマップ埋め込みエリア -->
+        <div id="access" class="shop-map-box fade-in-trigger">
+          <div class="map-wrapper">
+            <!-- レスポンシブなGoogleマップのiframe -->
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3243.682654316279!2d139.6663529768393!3d35.61085023326162!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018f515e064972d%3A0x67ee0d1e1c7f55a1!2z6Ieq55Sx44GM5LiY6aeF!5e0!3m2!1sja!2sjp!4v1716900000000!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       フッターセクション
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      
+      <!-- ロゴと簡単なコピー -->
+      <div class="footer-brand">
+        <a href="#" class="footer-logo">Cafe Blossom</a>
+        <p class="footer-tagline">心ほどける、特別な一杯とスイーツ</p>
+      </div>
+
+      <!-- SNSリンク（SVGアイコン） -->
+      <div class="footer-sns">
+        <!-- Instagram アイコン -->
+        <a href="#" class="sns-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sns-icon">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <!-- Twitter (X) アイコン -->
+        <a href="#" class="sns-link" aria-label="Twitter">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sns-icon">
+            <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+          </svg>
+        </a>
+        <!-- Facebook アイコン -->
+        <a href="#" class="sns-link" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sns-icon">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+          </svg>
+        </a>
+      </div>
+
+      <!-- コピーライト -->
+      <div class="footer-copy">
+        <p>&copy; 2026 Cafe Blossom. All Rights Reserved.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- 外部JavaScriptファイルの読み込み -->
+  <script src="main.js"></script>
+</body>
+</html>
